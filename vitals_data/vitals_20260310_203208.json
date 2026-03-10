@@ -1,0 +1,11 @@
+{
+  "session_start": "2026-03-10T20:32:08.769664",
+  "session_end": "2026-03-10T20:36:46.750515",
+  "total_readings": 660,
+  "vitals": [
+    {
+      "timestamp": "2026-03-10T20:32:38.496758",
+      "bpm": 56,
+      "spo2": 92.7,
+      "hrv": 200.0,
+      "respiratory_rate": 
